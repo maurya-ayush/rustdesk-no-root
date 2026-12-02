@@ -7,6 +7,30 @@ Everything is installed in your home folder. RustDesk listens only on
 `127.0.0.1` on the server, so no firewall changes or extra open ports are needed:
 the only way in is your normal SSH login.
 
+## Install
+
+> **Before you start**
+> - Only tested on **Debian 13, x86_64**. Other systems may not work.
+> - Get permission from your IT administrators before installing remote-access
+>   software on a university or company server.
+> - To use it you need an **SSH tunnel** from your computer to the server
+>   (see [Usage](#usage)).
+
+**Option 1 (safest): download, read, then run**
+
+```
+curl -fsSLO https://raw.githubusercontent.com/maurya-ayush/rustdesk-no-root/v1.0/install.sh ; less install.sh ; bash install.sh
+```
+
+**Option 2: one-liner**
+
+Piping into `bash` runs the script without you reading it, so you are trusting
+this URL and the repository owner.
+
+```
+curl -fsSL https://raw.githubusercontent.com/maurya-ayush/rustdesk-no-root/v1.0/install.sh | bash
+```
+
 ## Requirements
 
 - Linux server, **x86_64**. Tested only on Debian 13.
